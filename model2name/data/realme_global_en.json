@@ -785,7 +785,7 @@
     },
     "RMX5399": {
         "brand": "真我",
-        "model": "realme C100i India"
+        "model": "realme C01"
     },
     "RMX5363": {
         "brand": "真我",
@@ -878,6 +878,10 @@
     "RMX5125": {
         "brand": "真我",
         "model": "realme P4s 5G"
+    },
+    "RMX5398": {
+        "brand": "真我",
+        "model": "realme P4s Lite"
     },
     "RMX2191": {
         "brand": "真我",
