@@ -1119,6 +1119,10 @@
         "brand": "oppo",
         "model": "OPPO Pad 5 5G"
     },
+    "OPD2512": {
+        "brand": "oppo",
+        "model": "OPPO Pad 5 Pro"
+    },
     "OPD2419": {
         "brand": "oppo",
         "model": "OPPO Pad SE Wi-Fi"
@@ -1130,6 +1134,10 @@
     "OPD2516": {
         "brand": "oppo",
         "model": "OPPO Pad Mini"
+    },
+    "OPD2605": {
+        "brand": "oppo",
+        "model": "OPPO Pad 6 F"
     },
     "OB19B1": {
         "brand": "oppo",
