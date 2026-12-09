@@ -747,6 +747,10 @@
         "brand": "vivo",
         "model": "vivo Y05i"
     },
+    "V2668": {
+        "brand": "vivo",
+        "model": "vivo Y05s"
+    },
     "V2575": {
         "brand": "vivo",
         "model": "vivo Y11 5G"
@@ -1415,6 +1419,10 @@
         "brand": "vivo",
         "model": "iQOO 15R"
     },
+    "I2606": {
+        "brand": "vivo",
+        "model": "iQOO 16s"
+    },
     "I2202": {
         "brand": "vivo",
         "model": "iQOO Neo6"
@@ -1553,11 +1561,15 @@
     },
     "I2510": {
         "brand": "vivo",
-        "model": "iQOO Z11 Lite 5G"
+        "model": "iQOO Z11 Lite 44W 5G"
     },
     "I2515": {
         "brand": "vivo",
         "model": "iQOO Z11 Lite 44W 5G"
+    },
+    "I2516": {
+        "brand": "vivo",
+        "model": "iQOO Z12 Lite 5G"
     },
     "J2505": {
         "brand": "vivo",
@@ -1574,6 +1586,10 @@
     "J2607": {
         "brand": "vivo",
         "model": "JOVI V80"
+    },
+    "J2612": {
+        "brand": "vivo",
+        "model": "JOVI V80 FE"
     },
     "J2502": {
         "brand": "vivo",

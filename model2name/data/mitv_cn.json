@@ -951,13 +951,25 @@
         "brand": "小米电视",
         "model": "REDMI 电视 A Pro 75 2026"
     },
+    "L55RD-AP": {
+        "brand": "小米电视",
+        "model": "REDMI 电视 A Pro 55 2027"
+    },
     "L55RD-APD": {
         "brand": "小米电视",
         "model": "REDMI 电视 A Pro 55 2027 优选版"
     },
+    "L65RD-AP": {
+        "brand": "小米电视",
+        "model": "REDMI 电视 A Pro 65 2027"
+    },
     "L65RD-APD": {
         "brand": "小米电视",
         "model": "REDMI 电视 A Pro 65 2027 优选版"
+    },
+    "L75RD-AP": {
+        "brand": "小米电视",
+        "model": "REDMI 电视 A Pro 75 2027"
     },
     "L75RD-APD": {
         "brand": "小米电视",
@@ -966,6 +978,10 @@
     "L85RD-APD": {
         "brand": "小米电视",
         "model": "REDMI 电视 A Pro 85 2027 优选版"
+    },
+    "L100RD-APD": {
+        "brand": "小米电视",
+        "model": "REDMI 电视 A Pro 100 2027 优选版"
     },
     "L50M5-RK": {
         "brand": "小米电视",
@@ -1174,6 +1190,14 @@
     "L100RC-AP": {
         "brand": "小米电视",
         "model": "REDMI 电视 MAX 100 2026"
+    },
+    "L85RD-AP": {
+        "brand": "小米电视",
+        "model": "REDMI 电视 MAX 85 2027"
+    },
+    "L100RD-AP": {
+        "brand": "小米电视",
+        "model": "REDMI 电视 MAX 100 2027"
     },
     "P27UDA-RGP": {
         "brand": "小米电视",
