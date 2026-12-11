@@ -177,7 +177,15 @@
     },
     "M2505W1": {
         "brand": "小米穿戴设备",
-        "model": "Xiaomi Watch 5 LTE"
+        "model": "Xiaomi Watch 5 eSIM 版"
+    },
+    "M2609W1": {
+        "brand": "小米穿戴设备",
+        "model": "Xiaomi Watch 6 蓝牙版"
+    },
+    "M2522W1": {
+        "brand": "小米穿戴设备",
+        "model": "Xiaomi Watch 6 eSIM 版"
     },
     "REDMIWT02": {
         "brand": "小米穿戴设备",
@@ -286,6 +294,14 @@
     "M2442G1": {
         "brand": "小米穿戴设备",
         "model": "Xiaomi AI Glasses"
+    },
+    "M2557G1": {
+        "brand": "小米穿戴设备",
+        "model": "Xiaomi AI Glasses Pro 大框"
+    },
+    "M2563G1": {
+        "brand": "小米穿戴设备",
+        "model": "Xiaomi AI Glasses Pro 小框"
     },
     "M2101B1": {
         "brand": "小米穿戴设备",
