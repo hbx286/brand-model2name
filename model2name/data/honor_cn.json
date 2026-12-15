@@ -1073,7 +1073,7 @@
     },
     "MRK-AN00": {
         "brand": "荣耀",
-        "model": "荣耀畅玩 90 Plus"
+        "model": "荣耀畅玩 90 Pro"
     },
     "LAB-AN00": {
         "brand": "荣耀",
@@ -1654,6 +1654,10 @@
     "ONL-W09": {
         "brand": "荣耀",
         "model": "荣耀平板 X10 Mini 9.7 英寸 Wi-Fi 版"
+    },
+    "HLN-AN00": {
+        "brand": "荣耀",
+        "model": "荣耀平板 X10 Note 7.5 英寸 5G 版"
     },
     "HDN-W09": {
         "brand": "荣耀",

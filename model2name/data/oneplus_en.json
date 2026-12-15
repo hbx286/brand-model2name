@@ -551,6 +551,14 @@
         "brand": "一加",
         "model": "OnePlus Ace 7 Pro China"
     },
+    "PYN110": {
+        "brand": "一加",
+        "model": "OnePlus Turbo 7 China"
+    },
+    "PYP110": {
+        "brand": "一加",
+        "model": "OnePlus Turbo 7 Pro China"
+    },
     "AC2001": {
         "brand": "一加",
         "model": "OnePlus Nord India"
@@ -790,6 +798,18 @@
     "OPD2514": {
         "brand": "一加",
         "model": "OnePlus Pad 4 Global"
+    },
+    "OPD2607": {
+        "brand": "一加",
+        "model": "OnePlus Pad Go 2r Wi-Fi India"
+    },
+    "OPD2608": {
+        "brand": "一加",
+        "model": "OnePlus Pad Go 2r LTE India"
+    },
+    "OPD2621": {
+        "brand": "一加",
+        "model": "OnePlus Pad Go 2r Lite Edition India"
     },
     "W101IN": {
         "brand": "一加",

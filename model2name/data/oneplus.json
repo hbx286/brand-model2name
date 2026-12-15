@@ -551,6 +551,14 @@
         "brand": "一加",
         "model": "一加 Ace 7 Pro 国行版"
     },
+    "PYN110": {
+        "brand": "一加",
+        "model": "一加 Turbo 7 国行版"
+    },
+    "PYP110": {
+        "brand": "一加",
+        "model": "一加 Turbo 7 Pro 国行版"
+    },
     "AC2001": {
         "brand": "一加",
         "model": "一加 Nord 印度版"
@@ -790,6 +798,18 @@
     "OPD2514": {
         "brand": "一加",
         "model": "一加平板 4 国际版"
+    },
+    "OPD2607": {
+        "brand": "一加",
+        "model": "一加平板 Go 2r Wi-Fi 印度版"
+    },
+    "OPD2608": {
+        "brand": "一加",
+        "model": "一加平板 Go 2r LTE 印度版"
+    },
+    "OPD2621": {
+        "brand": "一加",
+        "model": "一加平板 Go 2r Lite Edition 印度版"
     },
     "W101IN": {
         "brand": "一加",
