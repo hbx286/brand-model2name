@@ -1211,6 +1211,10 @@
         "brand": "华为",
         "model": "华为麦芒 9 5G"
     },
+    "YEW-AL90": {
+        "brand": "华为",
+        "model": "华为畅享 100 Pro Max (麒麟 8020)"
+    },
     "HUAWEI TIT-AL00": {
         "brand": "华为",
         "model": "华为畅享 5 全网通版"
@@ -1582,10 +1586,6 @@
     "YEW-AL80": {
         "brand": "华为",
         "model": "华为畅享 100 Pro Max (麒麟 8020A)"
-    },
-    "YEW-AL90": {
-        "brand": "华为",
-        "model": "华为畅享 100 Pro Max (麒麟 8020)"
     },
     "ACO-AL00": {
         "brand": "华为",
