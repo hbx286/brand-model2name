@@ -339,6 +339,10 @@
         "brand": "魅族",
         "model": "魅族 22 (16GB+1TB)"
     },
+    "M518Q": {
+        "brand": "魅族",
+        "model": "魅族 AI 小方块"
+    },
     "M431Q": {
         "brand": "魅族",
         "model": "魅族 Lucky 08 公开版"
@@ -738,6 +742,10 @@
     "M512H": {
         "brand": "魅族",
         "model": "魅族 Mblu 22 Pro 国际版"
+    },
+    "M2621Q": {
+        "brand": "魅族",
+        "model": "魅蓝 30"
     },
     "S685Q": {
         "brand": "魅族",

@@ -339,6 +339,10 @@
         "brand": "魅族",
         "model": "MEIZU 22 (16GB+1TB)"
     },
+    "M518Q": {
+        "brand": "魅族",
+        "model": "MEIZU AI Cube"
+    },
     "M431Q": {
         "brand": "魅族",
         "model": "MEIZU Lucky 08"
@@ -738,6 +742,10 @@
     "M512H": {
         "brand": "魅族",
         "model": "MEIZU Mblu 22 Pro Global"
+    },
+    "M2621Q": {
+        "brand": "魅族",
+        "model": "mblu 30"
     },
     "S685H": {
         "brand": "魅族",
