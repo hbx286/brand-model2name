@@ -2627,6 +2627,18 @@
         "brand": "小米",
         "model": "REDMI Note 17 Pro Max 5G Saudi Arabia"
     },
+    "M077CE": {
+        "brand": "小米",
+        "model": "REDMI Note 18 China"
+    },
+    "M540BF": {
+        "brand": "小米",
+        "model": "REDMI Note 18 Pro China"
+    },
+    "M841EE": {
+        "brand": "小米",
+        "model": "REDMI Note 18 Pro Max China"
+    },
     "M2004J7AC": {
         "brand": "小米",
         "model": "Redmi 10X 5G China"
@@ -3786,6 +3798,18 @@
     "2604ERP4DC": {
         "brand": "小米",
         "model": "REDMI Pad 2 SE 4G China"
+    },
+    "2610FRP38G": {
+        "brand": "小米",
+        "model": "REDMI Pad 3 Global"
+    },
+    "2610FRP38I": {
+        "brand": "小米",
+        "model": "REDMI Pad 3 India"
+    },
+    "M887FA": {
+        "brand": "小米",
+        "model": "REDMI Pad 3 China"
     },
     "25079RPDCC": {
         "brand": "小米",

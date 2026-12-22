@@ -1227,6 +1227,18 @@
         "brand": "",
         "model": "REDMI Note 17 Pro / REDMI Note 17 Pro 焕新版"
     },
+    "M077CE": {
+        "brand": "",
+        "model": "REDMI Note 18"
+    },
+    "M540BF": {
+        "brand": "",
+        "model": "REDMI Note 18 Pro"
+    },
+    "M841EE": {
+        "brand": "",
+        "model": "REDMI Note 18 Pro Max"
+    },
     "M2004J7AC": {
         "brand": "",
         "model": "Redmi 10X 5G"
@@ -1482,6 +1494,10 @@
     "2604ERP4DC": {
         "brand": "",
         "model": "REDMI Pad 2 SE 4G"
+    },
+    "M887FA": {
+        "brand": "",
+        "model": "REDMI Pad 3"
     },
     "25079RPDCC": {
         "brand": "",
